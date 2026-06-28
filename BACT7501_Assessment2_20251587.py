@@ -102,13 +102,13 @@ class requisitionSystem:
     def displayRequisitions(self):
         print("\n===== REQUISITION =====")
         for detail in self.__details:
-            print("Requisition ID: ", detail["requisition_id"])
-            print("Employee Name: ", detail["staff_name"])
-            print("Employee ID: ", detail["staff_id"])
-            print("Date: ", detail["date"])
-            print("Approval Status: ", detail["requisition_status"])
-            print("Reference Number: ", detail["reference_number"])
+            print("Date: ",detail["date"])
+            print("Requisition ID: ",detail["requisition_id"])
+            print("Employee ID: ",detail["staff_id"])
+            print("Employee Name: ",detail["staff_name"])
             print("Requisition Total: $",detail["total"])
+            print("Approval Status: ",detail["requisition_status"])
+            print("Reference Number: ",detail["reference_number"])
             print("---------------")
 
     # Method to display requisition statistics
